@@ -1,0 +1,11 @@
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\bin\Debug\net10.0\JwtStore.Infra.deps.json
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\bin\Debug\net10.0\JwtStore.Infra.dll
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\bin\Debug\net10.0\JwtStore.Infra.pdb
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\obj\Debug\net10.0\JwtStore.Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\obj\Debug\net10.0\JwtStore.Infra.AssemblyInfoInputs.cache
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\obj\Debug\net10.0\JwtStore.Infra.AssemblyInfo.cs
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\obj\Debug\net10.0\JwtStore.Infra.csproj.CoreCompileInputs.cache
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\obj\Debug\net10.0\JwtStore.Infra.dll
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\obj\Debug\net10.0\refint\JwtStore.Infra.dll
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\obj\Debug\net10.0\JwtStore.Infra.pdb
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Infra\obj\Debug\net10.0\ref\JwtStore.Infra.dll

@@ -1,0 +1,4 @@
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Core\obj\Debug\net10.0\JwtStore.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Core\obj\Debug\net10.0\JwtStore.Core.AssemblyInfoInputs.cache
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Core\obj\Debug\net10.0\JwtStore.Core.AssemblyInfo.cs
+D:\OneDrive\CURSOS\PROJETOS\Baltaio\5-Advanced .Net Developer\5-SegurançaEmAPIs-3001\JwtStore\JwtStore.Core\obj\Debug\net10.0\JwtStore.Core.csproj.CoreCompileInputs.cache
